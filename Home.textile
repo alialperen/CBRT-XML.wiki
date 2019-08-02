@@ -1,0 +1,13 @@
+This homework based on organization schema of the Central Bank of Republic of Turkey. 
+There is one xsd file (cbrt.xsd) that includes the structure showed in TCMB_orgChart.jpg. 
+Since there are too many elements and attributes in the xsd, therefore it would require too much manual effort to implement, to avoid this complexity, in the project Jaxb Api is used. 
+
+* For validating xml files, Dom and Sax validations are implemented.
+* For parsing, developer can select which parser to be used by Jaxb Api. 
+* For querying xml files, XPATH is used.
+* For styling xml files XSLT is used. Only elements with the same name of xml files are styled. 
+* Xslt files also uses a single css file.
+
+For running time comparison of Dom and Sax parsers, 5 xml files created with different sizes. 
+Dom and Sax parsers run for 5 times and the average of the running times are calculated. 
+Time Difference means the difference running time t from running time t -1. 
